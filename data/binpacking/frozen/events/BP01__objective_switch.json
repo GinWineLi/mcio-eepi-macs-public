@@ -1,0 +1,12 @@
+{
+ "event_id": "BP01__objective_switch__v1",
+ "event_type": "objective_switch",
+ "base_id": "BP01",
+ "from_view_id": "BP01__v0",
+ "to_view_id": "BP01__objective_switch__v1",
+ "payload": {
+  "objective_type": "max_utilization",
+  "v0_num_bins": 6
+ },
+ "payload_sha256": "5e0b741b6d47f0b735754be1a70eeaa4557675d1837650275107854936f7a28d"
+}

@@ -1,0 +1,12 @@
+{
+ "event_id": "BP01__bin_unavailable__v1",
+ "event_type": "bin_unavailable",
+ "base_id": "BP01",
+ "from_view_id": "BP01__v0",
+ "to_view_id": "BP01__bin_unavailable__v1",
+ "payload": {
+  "bin_id": "B06",
+  "v0_num_bins": 6
+ },
+ "payload_sha256": "8ac5ce04f4885519ed58e153c2d8d0783675e4ce97eb96bb7a260ea94f689564"
+}

@@ -1,0 +1,287 @@
+{
+  "question_id": "39",
+  "n_constraints": 18,
+  "n_review_needed": 0,
+  "constraints": [
+    {
+      "source_span": "尽量降低开销",
+      "semantic_type": "objective",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": false,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "交通方式以地铁公交为主",
+      "semantic_type": "descriptive",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": {
+        "preferred_mode": "bus"
+      },
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": false,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "人均消费控制在400元以内",
+      "semantic_type": "metadata",
+      "hardness": "hard",
+      "operator": "<=",
+      "quantifier": {
+        "operator": "lte",
+        "value": 400,
+        "unit": "元/人"
+      },
+      "scope": "per_person_per_day",
+      "value": 400,
+      "unit": "元",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "价格低于600元每晚",
+      "semantic_type": "metadata",
+      "hardness": "hard",
+      "operator": "<=",
+      "quantifier": {
+        "operator": "lt",
+        "value": 600,
+        "unit": "元/晚"
+      },
+      "scope": "per_night",
+      "value": 600,
+      "unit": "元",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "打卡白马涧龙池、寒山寺、金鸡湖等经典景点",
+      "semantic_type": "entity_exact",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "attraction",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_reviewed_user_rule"
+    },
+    {
+      "source_span": "高品质住宿",
+      "semantic_type": "descriptive",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "hotel",
+      "verifiable": false,
+      "non_evaluable_modifiers": [
+        "高品质"
+      ],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "评分4.7以上",
+      "semantic_type": "metadata",
+      "hardness": "hard",
+      "operator": ">=",
+      "quantifier": {
+        "operator": "min",
+        "value": 4.7,
+        "unit": null
+      },
+      "scope": "whole_trip",
+      "value": 4.7,
+      "unit": "评分",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "文化+美食之旅",
+      "semantic_type": "objective",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": false,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "四天三晚",
+      "semantic_type": "travel_days",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": {
+        "days": 4,
+        "nights": 3
+      },
+      "scope": "whole_trip",
+      "value": 4,
+      "unit": "天",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "从2025年5月18日出发，5月21日返回",
+      "semantic_type": "date_range",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": {
+        "start": "2025-05-18",
+        "end": "2025-05-21"
+      },
+      "scope": "whole_trip",
+      "value": 2025,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "从杭州前往苏州",
+      "semantic_type": "metadata",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_auto_hard_metadata"
+    },
+    {
+      "source_span": "饮食推荐地道苏帮菜",
+      "semantic_type": "entity_category",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "restaurant",
+      "verifiable": true,
+      "non_evaluable_modifiers": [
+        "地道"
+      ],
+      "source": "annotation_rule_hard_phrase"
+    },
+    {
+      "source_span": "如松鼠桂鱼、响油鳝糊",
+      "semantic_type": "entity_category",
+      "hardness": "soft",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "restaurant",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_v1_only"
+    },
+    {
+      "source_span": "不限制预算",
+      "semantic_type": "metadata",
+      "hardness": "hard",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": true,
+      "non_evaluable_modifiers": [],
+      "source": "annotation_rule_hard_type"
+    },
+    {
+      "source_span": "饮食推荐地道苏帮菜如松鼠桂鱼、响油鳝糊",
+      "semantic_type": "descriptive",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "restaurant",
+      "verifiable": false,
+      "non_evaluable_modifiers": [
+        "地道"
+      ],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "地道苏帮菜",
+      "semantic_type": "descriptive",
+      "hardness": "descriptive",
+      "operator": "=",
+      "quantifier": "all",
+      "scope": "whole_trip",
+      "value": null,
+      "unit": "",
+      "entity_type": "none",
+      "verifiable": false,
+      "non_evaluable_modifiers": [
+        "地道"
+      ],
+      "source": "annotation_normalized_descriptive"
+    },
+    {
+      "source_span": "每日活动时间小于等于840分钟（环境规则）",
+      "semantic_type": "time_limit",
+      "hardness": "hard",
+      "operator": "<=",
+      "quantifier": "all",
+      "scope": "per_day",
+      "value": 840,
+      "unit": "分钟",
+      "entity_type": "none",
+      "verifiable": true,
+      "source": "environment_rule"
+    },
+    {
+      "source_span": "市内交通 mode 只有 bus/taxi（环境规则）",
+      "semantic_type": "transport",
+      "hardness": "descriptive",
+      "operator": "in",
+      "quantifier": "all",
+      "scope": "per_day",
+      "value": [
+        "bus",
+        "taxi"
+      ],
+      "entity_type": "none",
+      "verifiable": false,
+      "source": "annotation_transport_flexible"
+    }
+  ]
+}

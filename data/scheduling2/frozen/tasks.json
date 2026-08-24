@@ -1,0 +1,107 @@
+[
+ {
+  "question_id": "FT06__late_added_job",
+  "domain": "scheduling",
+  "scenario": "late_added_job",
+  "question": "FT06 车间有 6 台机器，需要加工 6 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：新增一个紧急工件 J006（依次在 M002(8)→M004(7)→M000(6) 上加工），必须在 29 分钟前完成全部工序。请将新工件插入现有排程。",
+  "code_path": "templates/late_added_job_template.py"
+ },
+ {
+  "question_id": "FT06__machine_unavailability",
+  "domain": "scheduling",
+  "scenario": "machine_unavailability",
+  "question": "FT06 车间有 6 台机器，需要加工 6 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：加工过程中设备故障——M002 在开工后第 14 到第 22 分钟期间停机无法使用。请重新安排全部工序以避开故障时段。",
+  "code_path": "templates/machine_unavailability_template.py"
+ },
+ {
+  "question_id": "FT06__objective_change",
+  "domain": "scheduling",
+  "scenario": "objective_change",
+  "question": "FT06 车间有 6 台机器，需要加工 6 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：目标函数变更为最小化加权延期惩罚。每个工件有截止时间和权重：J000 截止28 权重1，J001 截止47 权重2，J002 截止30 权重3，J003 截止35 权重1，J004 截止28 权重2，J005 截止34 权重3。加权延期 = Σ 权重 × max(0, 完工时间 − 截止时间)。请重新优化排程以适应新目标。",
+  "code_path": "templates/objective_change_template.py"
+ },
+ {
+  "question_id": "FT06__release_time",
+  "domain": "scheduling",
+  "scenario": "release_time",
+  "question": "FT06 车间有 6 台机器，需要加工 6 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：部分工件因原料未到货，其首道工序有最早开始时间（释放时间）：J000 最早 6 时刻开始，J001 最早 1 时刻开始。请重新排程满足释放时间约束。",
+  "code_path": "templates/release_time_template.py"
+ },
+ {
+  "question_id": "FT06__static",
+  "domain": "scheduling",
+  "scenario": "static",
+  "question": "FT06 车间有 6 台机器，需要加工 6 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。",
+  "code_path": "templates/static_template.py"
+ },
+ {
+  "question_id": "LA01__late_added_job",
+  "domain": "scheduling",
+  "scenario": "late_added_job",
+  "question": "LA01 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：新增一个紧急工件 J010（依次在 M002(78)→M004(57)→M003(51) 上加工），必须在 465 分钟前完成全部工序。请将新工件插入现有排程。",
+  "code_path": "templates/late_added_job_template.py"
+ },
+ {
+  "question_id": "LA01__machine_unavailability",
+  "domain": "scheduling",
+  "scenario": "machine_unavailability",
+  "question": "LA01 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：加工过程中设备故障——M002 在开工后第 167 到第 267 分钟期间停机无法使用。请重新安排全部工序以避开故障时段。",
+  "code_path": "templates/machine_unavailability_template.py"
+ },
+ {
+  "question_id": "LA01__objective_change",
+  "domain": "scheduling",
+  "scenario": "objective_change",
+  "question": "LA01 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：目标函数变更为最小化加权延期惩罚。每个工件有截止时间和权重：J000 截止370 权重1，J001 截止354 权重1，J002 截止321 权重3，J003 截止312 权重2，J004 截止413 权重1，J005 截止325 权重2，J006 截止327 权重2，J007 截止330 权重1，J008 截止324 权重3，J009 截止348 权重3。加权延期 = Σ 权重 × max(0, 完工时间 − 截止时间)。请重新优化排程以适应新目标。",
+  "code_path": "templates/objective_change_template.py"
+ },
+ {
+  "question_id": "LA01__release_time",
+  "domain": "scheduling",
+  "scenario": "release_time",
+  "question": "LA01 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：部分工件因原料未到货，其首道工序有最早开始时间（释放时间）：J003 最早 139 时刻开始，J007 最早 78 时刻开始。请重新排程满足释放时间约束。",
+  "code_path": "templates/release_time_template.py"
+ },
+ {
+  "question_id": "LA01__static",
+  "domain": "scheduling",
+  "scenario": "static",
+  "question": "LA01 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。",
+  "code_path": "templates/static_template.py"
+ },
+ {
+  "question_id": "LA02__late_added_job",
+  "domain": "scheduling",
+  "scenario": "late_added_job",
+  "question": "LA02 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：新增一个紧急工件 J010（依次在 M002(67)→M001(59)→M004(38) 上加工），必须在 434 分钟前完成全部工序。请将新工件插入现有排程。",
+  "code_path": "templates/late_added_job_template.py"
+ },
+ {
+  "question_id": "LA02__machine_unavailability",
+  "domain": "scheduling",
+  "scenario": "machine_unavailability",
+  "question": "LA02 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：加工过程中设备故障——M002 在开工后第 164 到第 262 分钟期间停机无法使用。请重新安排全部工序以避开故障时段。",
+  "code_path": "templates/machine_unavailability_template.py"
+ },
+ {
+  "question_id": "LA02__objective_change",
+  "domain": "scheduling",
+  "scenario": "objective_change",
+  "question": "LA02 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：目标函数变更为最小化加权延期惩罚。每个工件有截止时间和权重：J000 截止337 权重3，J001 截止332 权重3，J002 截止328 权重1，J003 截止394 权重1，J004 截止320 权重3，J005 截止307 权重2，J006 截止385 权重2，J007 截止309 权重1，J008 截止319 权重1，J009 截止307 权重2。加权延期 = Σ 权重 × max(0, 完工时间 − 截止时间)。请重新优化排程以适应新目标。",
+  "code_path": "templates/objective_change_template.py"
+ },
+ {
+  "question_id": "LA02__release_time",
+  "domain": "scheduling",
+  "scenario": "release_time",
+  "question": "LA02 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。\n事件：部分工件因原料未到货，其首道工序有最早开始时间（释放时间）：J008 最早 1 时刻开始，J009 最早 1 时刻开始。请重新排程满足释放时间约束。",
+  "code_path": "templates/release_time_template.py"
+ },
+ {
+  "question_id": "LA02__static",
+  "domain": "scheduling",
+  "scenario": "static",
+  "question": "LA02 车间有 5 台机器，需要加工 10 个工件。\n\n每个工件包含多道工序，每道工序在指定机器上加工固定时长（工件和工序的详细数据见实例数据）。\n\n约束：同一工件的工序必须按顺序执行（前一道结束、后一道才能开始）；同一台机器同一时刻只能加工一个工件。\n目标：最小化全部工件的完工时间（makespan，即最后一个工件完成的时间）。",
+  "code_path": "templates/static_template.py"
+ }
+]

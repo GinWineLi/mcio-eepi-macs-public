@@ -1,0 +1,99 @@
+{
+ "schema_version": "binpacking.v1",
+ "generator_version": "binpacking-dataset-v1",
+ "seed": 42,
+ "bases": [
+  "bp01",
+  "bp02",
+  "bp03"
+ ],
+ "scenarios": [
+  "static",
+  "bin_unavailable",
+  "new_items",
+  "capacity_change",
+  "objective_switch"
+ ],
+ "references": {
+  "BP01__static": {
+   "status": "OPTIMAL",
+   "objective": 6
+  },
+  "BP01__bin_unavailable": {
+   "status": "OPTIMAL",
+   "objective": 6
+  },
+  "BP01__new_items": {
+   "status": "OPTIMAL",
+   "objective": 7
+  },
+  "BP01__capacity_change": {
+   "status": "OPTIMAL",
+   "objective": 6
+  },
+  "BP01__objective_switch": {
+   "status": "OPTIMAL",
+   "objective": -59848
+  },
+  "BP02__static": {
+   "status": "OPTIMAL",
+   "objective": 7
+  },
+  "BP02__bin_unavailable": {
+   "status": "OPTIMAL",
+   "objective": 7
+  },
+  "BP02__new_items": {
+   "status": "OPTIMAL",
+   "objective": 8
+  },
+  "BP02__capacity_change": {
+   "status": "OPTIMAL",
+   "objective": 7
+  },
+  "BP02__objective_switch": {
+   "status": "OPTIMAL",
+   "objective": -69744
+  },
+  "BP03__static": {
+   "status": "OPTIMAL",
+   "objective": 8
+  },
+  "BP03__bin_unavailable": {
+   "status": "OPTIMAL",
+   "objective": 8
+  },
+  "BP03__new_items": {
+   "status": "OPTIMAL",
+   "objective": 9
+  },
+  "BP03__capacity_change": {
+   "status": "OPTIMAL",
+   "objective": 8
+  },
+  "BP03__objective_switch": {
+   "status": "OPTIMAL",
+   "objective": -79538
+  }
+ },
+ "episodes": [
+  "BP01__static",
+  "BP01__bin_unavailable",
+  "BP01__new_items",
+  "BP01__capacity_change",
+  "BP01__objective_switch",
+  "BP02__static",
+  "BP02__bin_unavailable",
+  "BP02__new_items",
+  "BP02__capacity_change",
+  "BP02__objective_switch",
+  "BP03__static",
+  "BP03__bin_unavailable",
+  "BP03__new_items",
+  "BP03__capacity_change",
+  "BP03__objective_switch"
+ ],
+ "episode_count": 15,
+ "reference_count": 15,
+ "manifest_sha256": "54f37e865d4747e9a2027693106b1e449abf24a8763ed540773315777735e7dc"
+}

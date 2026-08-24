@@ -1,0 +1,90 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-public-review-root}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-uav_base}
+    ports:
+      - "${MYSQL_PORT:-3407}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./data/poi_base.sql:/docker-entrypoint-initdb.d/01_poi_base.sql:ro
+      - ./data/mcio_extensions.sql:/docker-entrypoint-initdb.d/02_mcio_extensions.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$${MYSQL_ROOT_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 45s
+
+  # Run the expanded-domain seed explicitly. This is idempotent and makes the
+  # second database independent of MySQL's first-start init-file ordering.
+  mcio-init:
+    image: mysql:8.0
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-public-review-root}
+    volumes:
+      - ./data/mcio_extensions.sql:/seed/mcio_extensions.sql:ro
+    command:
+      - /bin/sh
+      - -c
+      - |
+        until mysql --protocol=TCP -hmysql -uroot -p"$${MYSQL_ROOT_PASSWORD}" -e "SELECT 1" >/dev/null 2>&1; do sleep 2; done
+        mysql --protocol=TCP -hmysql -uroot -p"$${MYSQL_ROOT_PASSWORD}" < /seed/mcio_extensions.sql
+    restart: "no"
+
+  travel-api:
+    build: .
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-public-review-root}
+      DB_PORT: "3306"
+      DB_NAME: ${MYSQL_DATABASE:-uav_base}
+    command: >-
+      python benchmark/env/server/baseConsultApi.py
+      --host mysql --user root
+      --password ${MYSQL_ROOT_PASSWORD:-public-review-root}
+      --port 3306 --database ${MYSQL_DATABASE:-uav_base}
+      --api_server_port 8012
+    ports:
+      - "${TRAVEL_API_PORT:-8012}:8012"
+
+  scheduling-api:
+    build: .
+    depends_on:
+      mcio-init:
+        condition: service_completed_successfully
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-public-review-root}
+      DB_PORT: "3306"
+      DB_NAME: mcio
+    command: uvicorn src.scheduling2.api:app --host 0.0.0.0 --port 8021
+    ports:
+      - "${SCHEDULING_API_PORT:-8021}:8021"
+
+  binpacking-api:
+    build: .
+    depends_on:
+      mcio-init:
+        condition: service_completed_successfully
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-public-review-root}
+      DB_PORT: "3306"
+      DB_NAME: mcio
+    command: uvicorn src.binpacking.api:app --host 0.0.0.0 --port 8022
+    ports:
+      - "${BINPACKING_API_PORT:-8022}:8022"
+
+volumes:
+  mysql_data:

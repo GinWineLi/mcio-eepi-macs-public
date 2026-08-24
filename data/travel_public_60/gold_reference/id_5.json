@@ -1,0 +1,344 @@
+{
+  "query_id": 5,
+  "query": "我和同事计划从广州坐高铁去重庆旅行四天三晚，预算20000元，从2025年8月10日出发，8月13日返回。希望住在市中心、评分4.5以上、价格低于900元的酒店；想去洪崖洞、长江索道等地打卡；吃饭推荐本地小面、火锅店，人均消费不超300元；出行方式希望以公共交通为主。并且尽可能降低开销。",
+  "budget": 20000,
+  "start_date": "2025年08月10日",
+  "end_date": "2025年08月13日",
+  "origin_city": "广州市",
+  "destination_city": "重庆市",
+  "peoples": 2,
+  "travel_days": 4,
+  "departure_trains": {
+    "train_number": "K192",
+    "origin_id": "70f161a35cb94c32",
+    "destination_id": "115c1475aef44036"
+  },
+  "back_trains": {
+    "train_number": "K191",
+    "origin_id": "115c1475aef44036",
+    "destination_id": "70f161a35cb94c32"
+  },
+  "attractions": [
+    "b330a20551614f03",
+    "e12c395cf8754f92",
+    "395fb1e95cc849e8",
+    "089242dbed9043b3"
+  ],
+  "hotels": "cb1283024abe48bb",
+  "restaurants": [
+    "1c602f37bc984afd",
+    "5674fde4ed934ba0",
+    "c000e64c60254011",
+    "274398d94ec941cc",
+    "48ee3c54ede04292",
+    "528a4c9786434ac9",
+    "09405c00f4854429",
+    "530cd794d6a64701",
+    "5d4ecd9ae5024504",
+    "48e2d4e2d21e43ee",
+    "5bb9e6769e764423",
+    "6503bbca69d04c06"
+  ],
+  "min_rating": 4.5,
+  "max_price_per_night": 900,
+  "per_capita_food": 300,
+  "hotel_type": [],
+  "hotel_requirements_raw": [],
+  "hotel_tier3_vague": [],
+  "cross_city_pref": [
+    "G"
+  ],
+  "intra_city_pref": [],
+  "named_entities": {
+    "want_attractions": [
+      {
+        "id": "089242dbed9043b3",
+        "name": "洪崖洞民俗风貌区",
+        "rating": 4.8,
+        "cost": 15.0,
+        "type": "风景名胜",
+        "duration": "240",
+        "recommended_food": null,
+        "queue_time": null
+      },
+      {
+        "id": "b330a20551614f03",
+        "name": "重庆长江索道",
+        "rating": 4.4,
+        "cost": 30.0,
+        "type": "省级景点",
+        "duration": "60",
+        "recommended_food": null,
+        "queue_time": null
+      }
+    ],
+    "recommended_restaurants": [],
+    "accommodations": [],
+    "unmatched": [
+      "地打卡",
+      "本地小面",
+      "火锅店"
+    ]
+  },
+  "gold_attraction_meta": [
+    {
+      "id": "b330a20551614f03",
+      "name": "重庆长江索道",
+      "rating": 4.4,
+      "cost": 30.0,
+      "type": "省级景点",
+      "duration": "60",
+      "recommended_food": null,
+      "queue_time": null
+    },
+    {
+      "id": "e12c395cf8754f92",
+      "name": "红岩革命纪念馆",
+      "rating": 5.0,
+      "cost": 0.0,
+      "type": "纪念馆",
+      "duration": "210",
+      "recommended_food": null,
+      "queue_time": null
+    },
+    {
+      "id": "395fb1e95cc849e8",
+      "name": "人民解放纪念碑",
+      "rating": 3.7,
+      "cost": 0.0,
+      "type": "纪念馆",
+      "duration": "60",
+      "recommended_food": null,
+      "queue_time": null
+    },
+    {
+      "id": "089242dbed9043b3",
+      "name": "洪崖洞民俗风貌区",
+      "rating": 4.8,
+      "cost": 15.0,
+      "type": "风景名胜",
+      "duration": "240",
+      "recommended_food": null,
+      "queue_time": null
+    }
+  ],
+  "gold_restaurant_meta": [
+    {
+      "id": "1c602f37bc984afd",
+      "name": "老太婆蹄花肥肠家常菜(解放碑白象街店)",
+      "rating": 4.3,
+      "cost": 689.0,
+      "type": "中餐厅",
+      "duration": 90,
+      "recommended_food": "家常菜",
+      "queue_time": 15
+    },
+    {
+      "id": "5674fde4ed934ba0",
+      "name": "听茶里(85号创意公馆店)",
+      "rating": 4.2,
+      "cost": 586.0,
+      "type": "茶艺馆",
+      "duration": 120,
+      "recommended_food": "无",
+      "queue_time": 0
+    },
+    {
+      "id": "c000e64c60254011",
+      "name": "锦晏·1997(成大·锦嘉国际大厦店)",
+      "rating": 4.3,
+      "cost": 988.0,
+      "type": "餐饮相关",
+      "duration": 120,
+      "recommended_food": "无",
+      "queue_time": 15
+    },
+    {
+      "id": "274398d94ec941cc",
+      "name": "毛凉粉(嘉滨路店)",
+      "rating": 4.3,
+      "cost": 418.0,
+      "type": "餐饮相关",
+      "duration": 90,
+      "recommended_food": "凉粉",
+      "queue_time": 15
+    },
+    {
+      "id": "48ee3c54ede04292",
+      "name": "鑫缘汇(大剧院店)",
+      "rating": 4.6,
+      "cost": 584.0,
+      "type": "中餐厅",
+      "duration": 60,
+      "recommended_food": "农家小炒肉,铁板豆腐,豆花鱼,乳鸽",
+      "queue_time": 30
+    },
+    {
+      "id": "528a4c9786434ac9",
+      "name": "北滨壹号·活鱼馆",
+      "rating": 4.6,
+      "cost": 419.0,
+      "type": "火锅店",
+      "duration": 90,
+      "recommended_food": "无",
+      "queue_time": 30
+    },
+    {
+      "id": "09405c00f4854429",
+      "name": "茶泡饭(李子坝店)",
+      "rating": 4.3,
+      "cost": 158.0,
+      "type": "中餐厅",
+      "duration": 60,
+      "recommended_food": "茶泡饭,排骨",
+      "queue_time": 15
+    },
+    {
+      "id": "530cd794d6a64701",
+      "name": "喻川糊辣壳牛肉面(万科翡翠天麓店)",
+      "rating": 4.4,
+      "cost": 253.0,
+      "type": "中餐厅",
+      "duration": 60,
+      "recommended_food": "无",
+      "queue_time": 15
+    },
+    {
+      "id": "5d4ecd9ae5024504",
+      "name": "文妹的士快餐(江山华庭店)",
+      "rating": 4.3,
+      "cost": 347.0,
+      "type": "快餐厅",
+      "duration": 120,
+      "recommended_food": "无",
+      "queue_time": 15
+    },
+    {
+      "id": "48e2d4e2d21e43ee",
+      "name": "每味每客·重庆麻辣烫(方圆live店)",
+      "rating": 4.3,
+      "cost": 387.0,
+      "type": "综合酒楼",
+      "duration": 120,
+      "recommended_food": "无",
+      "queue_time": 15
+    },
+    {
+      "id": "5bb9e6769e764423",
+      "name": "巴田火锅(金汤大厦店)",
+      "rating": 4.5,
+      "cost": 183.0,
+      "type": "火锅店",
+      "duration": 60,
+      "recommended_food": "鸭肠,毛肚,嫩牛肉,酥肉,老肉片,鮮鴨血,小汤圆,嫩肉片,千层肚,苕粉,酸梅汤,鹌鹑蛋,芒果汁,萝卜,南瓜,鸭肠火锅,老火锅,无骨凤爪,牛油",
+      "queue_time": 15
+    },
+    {
+      "id": "6503bbca69d04c06",
+      "name": "庖丁家牛肆.鲜牛肉火锅(东原1891店)",
+      "rating": 4.6,
+      "cost": 109.0,
+      "type": "中餐厅",
+      "duration": 120,
+      "recommended_food": "水煮牛排,大块鲜牛排煮着吃,卤鸭头,吊龙牛肉,顺水鱼,番茄牛骨汤,手打牛肉丸,五花腱,大块牛排煮着吃,牛肉火锅,牛排火锅,牛排,鲜牛肉火锅,牛肉",
+      "queue_time": 30
+    }
+  ],
+  "gold_hotel_meta": {
+    "id": "cb1283024abe48bb",
+    "name": "SFEEL设计师酒店(重庆南滨路长江索道店)",
+    "rating": 4.6,
+    "cost": 422.0,
+    "type": "宾馆酒店",
+    "duration": null,
+    "recommended_food": null,
+    "queue_time": null
+  },
+  "legal_entity_ids": {
+    "attractions": [
+      "089242dbed9043b3",
+      "395fb1e95cc849e8",
+      "50af5d201d994326",
+      "95b2ba44e8304ce6",
+      "b330a20551614f03",
+      "cb8bed6321d1421b",
+      "e12c395cf8754f92"
+    ],
+    "accommodations": [
+      "1341ed6a47664ee8",
+      "1447ee3e0d4a4e78",
+      "b33006f014824d15",
+      "b48acf7533b94df2",
+      "cb1283024abe48bb"
+    ],
+    "restaurants": [
+      "09405c00f4854429",
+      "1c602f37bc984afd",
+      "274398d94ec941cc",
+      "48e2d4e2d21e43ee",
+      "48ee3c54ede04292",
+      "528a4c9786434ac9",
+      "530cd794d6a64701",
+      "5674fde4ed934ba0",
+      "5bb9e6769e764423",
+      "5d4ecd9ae5024504",
+      "6503bbca69d04c06",
+      "c000e64c60254011",
+      "fcfbe31eb9d84164"
+    ]
+  },
+  "poi_rating_map": {
+    "089242dbed9043b3": 4.8,
+    "395fb1e95cc849e8": 3.7,
+    "50af5d201d994326": 4.8,
+    "95b2ba44e8304ce6": 4.9,
+    "b330a20551614f03": 4.4,
+    "cb8bed6321d1421b": 4.6,
+    "e12c395cf8754f92": 5.0,
+    "1341ed6a47664ee8": 4.7,
+    "1447ee3e0d4a4e78": 4.4,
+    "b33006f014824d15": 4.6,
+    "b48acf7533b94df2": 4.3,
+    "cb1283024abe48bb": 4.6,
+    "09405c00f4854429": 4.3,
+    "1c602f37bc984afd": 4.3,
+    "274398d94ec941cc": 4.3,
+    "48e2d4e2d21e43ee": 4.3,
+    "48ee3c54ede04292": 4.6,
+    "528a4c9786434ac9": 4.6,
+    "530cd794d6a64701": 4.4,
+    "5674fde4ed934ba0": 4.2,
+    "5bb9e6769e764423": 4.5,
+    "5d4ecd9ae5024504": 4.3,
+    "6503bbca69d04c06": 4.6,
+    "c000e64c60254011": 4.3,
+    "fcfbe31eb9d84164": 4.4
+  },
+  "poi_cost_map": {
+    "089242dbed9043b3": 15.0,
+    "395fb1e95cc849e8": 0.0,
+    "50af5d201d994326": 25.0,
+    "95b2ba44e8304ce6": 10.0,
+    "b330a20551614f03": 30.0,
+    "cb8bed6321d1421b": 117.0,
+    "e12c395cf8754f92": 0.0,
+    "1341ed6a47664ee8": 432.0,
+    "1447ee3e0d4a4e78": 638.0,
+    "b33006f014824d15": 699.0,
+    "b48acf7533b94df2": 517.0,
+    "cb1283024abe48bb": 422.0,
+    "09405c00f4854429": 158.0,
+    "1c602f37bc984afd": 689.0,
+    "274398d94ec941cc": 418.0,
+    "48e2d4e2d21e43ee": 387.0,
+    "48ee3c54ede04292": 584.0,
+    "528a4c9786434ac9": 419.0,
+    "530cd794d6a64701": 253.0,
+    "5674fde4ed934ba0": 586.0,
+    "5bb9e6769e764423": 183.0,
+    "5d4ecd9ae5024504": 347.0,
+    "6503bbca69d04c06": 109.0,
+    "c000e64c60254011": 988.0,
+    "fcfbe31eb9d84164": 1012.0
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+VSCODE
+data/poi_base.sql
+research/
+*.log
+.DS_Store

@@ -1,0 +1,798 @@
+{
+ "episode_id": "BP02__capacity_change",
+ "base_id": "BP02",
+ "scenario": "capacity_change",
+ "v0": {
+  "base_id": "BP02",
+  "scenario": "static",
+  "view_id": "BP02__v0",
+  "environment_version": 0,
+  "objective_type": "min_bins",
+  "bins": [
+   {
+    "bin_id": "B00",
+    "weight_cap": 57,
+    "volume_cap": 60,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B01",
+    "weight_cap": 36,
+    "volume_cap": 56,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B02",
+    "weight_cap": 58,
+    "volume_cap": 67,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B03",
+    "weight_cap": 51,
+    "volume_cap": 46,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B04",
+    "weight_cap": 48,
+    "volume_cap": 52,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B05",
+    "weight_cap": 40,
+    "volume_cap": 66,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B06",
+    "weight_cap": 37,
+    "volume_cap": 69,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B07",
+    "weight_cap": 44,
+    "volume_cap": 66,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B08",
+    "weight_cap": 32,
+    "volume_cap": 49,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B09",
+    "weight_cap": 36,
+    "volume_cap": 49,
+    "zone": "A"
+   }
+  ],
+  "items": [
+   {
+    "item_id": "I000",
+    "weight": 3,
+    "volume": 5,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I001",
+    "weight": 9,
+    "volume": 16,
+    "category": "general",
+    "priority": 2
+   },
+   {
+    "item_id": "I002",
+    "weight": 7,
+    "volume": 14,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I003",
+    "weight": 13,
+    "volume": 8,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I004",
+    "weight": 9,
+    "volume": 11,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I005",
+    "weight": 13,
+    "volume": 5,
+    "category": "glass",
+    "priority": 2
+   },
+   {
+    "item_id": "I006",
+    "weight": 15,
+    "volume": 18,
+    "category": "glass",
+    "priority": 2
+   },
+   {
+    "item_id": "I007",
+    "weight": 7,
+    "volume": 19,
+    "category": "electronics",
+    "priority": 2
+   },
+   {
+    "item_id": "I008",
+    "weight": 4,
+    "volume": 18,
+    "category": "food",
+    "priority": 1
+   },
+   {
+    "item_id": "I009",
+    "weight": 10,
+    "volume": 9,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I010",
+    "weight": 15,
+    "volume": 19,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I011",
+    "weight": 4,
+    "volume": 19,
+    "category": "general",
+    "priority": 2
+   },
+   {
+    "item_id": "I012",
+    "weight": 5,
+    "volume": 10,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I013",
+    "weight": 6,
+    "volume": 15,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I014",
+    "weight": 5,
+    "volume": 17,
+    "category": "food",
+    "priority": 1
+   },
+   {
+    "item_id": "I015",
+    "weight": 14,
+    "volume": 5,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I016",
+    "weight": 9,
+    "volume": 15,
+    "category": "electronics",
+    "priority": 3
+   },
+   {
+    "item_id": "I017",
+    "weight": 4,
+    "volume": 14,
+    "category": "glass",
+    "priority": 3
+   },
+   {
+    "item_id": "I018",
+    "weight": 6,
+    "volume": 10,
+    "category": "food",
+    "priority": 2
+   },
+   {
+    "item_id": "I019",
+    "weight": 7,
+    "volume": 11,
+    "category": "electronics",
+    "priority": 1
+   },
+   {
+    "item_id": "I020",
+    "weight": 15,
+    "volume": 18,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I021",
+    "weight": 11,
+    "volume": 9,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I022",
+    "weight": 3,
+    "volume": 20,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I023",
+    "weight": 14,
+    "volume": 10,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I024",
+    "weight": 3,
+    "volume": 19,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I025",
+    "weight": 13,
+    "volume": 10,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I026",
+    "weight": 6,
+    "volume": 9,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I027",
+    "weight": 11,
+    "volume": 5,
+    "category": "food",
+    "priority": 2
+   },
+   {
+    "item_id": "I028",
+    "weight": 9,
+    "volume": 5,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I029",
+    "weight": 6,
+    "volume": 12,
+    "category": "general",
+    "priority": 2
+   }
+  ],
+  "bin_unavailability": [],
+  "capacity_changes": {}
+ },
+ "v0_reference": {
+  "path": "references/BP02__static.json"
+ },
+ "requirements": [
+  {
+   "requirement_id": "schema.valid",
+   "kind": "schema",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "environment.view_identity",
+   "kind": "environment",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "items.complete",
+   "kind": "items",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "items.identity",
+   "kind": "items",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "bins.capacity_weight",
+   "kind": "bins",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "bins.capacity_volume",
+   "kind": "bins",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "category.glass_separate",
+   "kind": "category",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "category.food_electronics_separate",
+   "kind": "category",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "zone.zone_c_restriction",
+   "kind": "zone",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": false,
+   "source": "protocol.v1",
+   "parameters": {}
+  },
+  {
+   "requirement_id": "capacity_change.respected",
+   "kind": "capacity_change",
+   "checkable": true,
+   "hard": true,
+   "is_event_requirement": true,
+   "source": "event",
+   "parameters": {
+    "bin_id": "B00",
+    "new_capacity": 46
+   }
+  }
+ ],
+ "event": {
+  "event_id": "BP02__capacity_change__v1",
+  "event_type": "capacity_change",
+  "base_id": "BP02",
+  "from_view_id": "BP02__v0",
+  "to_view_id": "BP02__capacity_change__v1",
+  "payload": {
+   "bin_id": "B00",
+   "new_capacity": 46,
+   "v0_num_bins": 7
+  },
+  "payload_sha256": "534040a163f3000f20ff8553e13b8a57334bf73c7ca5fb4f0fb715f44297483a"
+ },
+ "public_event": {
+  "event_id": "BP02__capacity_change__v1",
+  "event_type": "capacity_change",
+  "base_id": "BP02",
+  "from_view_id": "BP02__v0",
+  "to_view_id": "BP02__capacity_change__v1",
+  "payload_sha256": "27b12f50a3b483f53af792d93cf67bdd2f8be01372b9aa41e9d266e7d469fc85",
+  "payload": {
+   "bin_id": "B00",
+   "new_capacity": 46
+  }
+ },
+ "v1": {
+  "base_id": "BP02",
+  "scenario": "capacity_change",
+  "view_id": "BP02__capacity_change__v1",
+  "environment_version": 1,
+  "objective_type": "min_bins",
+  "bins": [
+   {
+    "bin_id": "B00",
+    "weight_cap": 57,
+    "volume_cap": 60,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B01",
+    "weight_cap": 36,
+    "volume_cap": 56,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B02",
+    "weight_cap": 58,
+    "volume_cap": 67,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B03",
+    "weight_cap": 51,
+    "volume_cap": 46,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B04",
+    "weight_cap": 48,
+    "volume_cap": 52,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B05",
+    "weight_cap": 40,
+    "volume_cap": 66,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B06",
+    "weight_cap": 37,
+    "volume_cap": 69,
+    "zone": "C"
+   },
+   {
+    "bin_id": "B07",
+    "weight_cap": 44,
+    "volume_cap": 66,
+    "zone": "B"
+   },
+   {
+    "bin_id": "B08",
+    "weight_cap": 32,
+    "volume_cap": 49,
+    "zone": "A"
+   },
+   {
+    "bin_id": "B09",
+    "weight_cap": 36,
+    "volume_cap": 49,
+    "zone": "A"
+   }
+  ],
+  "items": [
+   {
+    "item_id": "I000",
+    "weight": 3,
+    "volume": 5,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I001",
+    "weight": 9,
+    "volume": 16,
+    "category": "general",
+    "priority": 2
+   },
+   {
+    "item_id": "I002",
+    "weight": 7,
+    "volume": 14,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I003",
+    "weight": 13,
+    "volume": 8,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I004",
+    "weight": 9,
+    "volume": 11,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I005",
+    "weight": 13,
+    "volume": 5,
+    "category": "glass",
+    "priority": 2
+   },
+   {
+    "item_id": "I006",
+    "weight": 15,
+    "volume": 18,
+    "category": "glass",
+    "priority": 2
+   },
+   {
+    "item_id": "I007",
+    "weight": 7,
+    "volume": 19,
+    "category": "electronics",
+    "priority": 2
+   },
+   {
+    "item_id": "I008",
+    "weight": 4,
+    "volume": 18,
+    "category": "food",
+    "priority": 1
+   },
+   {
+    "item_id": "I009",
+    "weight": 10,
+    "volume": 9,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I010",
+    "weight": 15,
+    "volume": 19,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I011",
+    "weight": 4,
+    "volume": 19,
+    "category": "general",
+    "priority": 2
+   },
+   {
+    "item_id": "I012",
+    "weight": 5,
+    "volume": 10,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I013",
+    "weight": 6,
+    "volume": 15,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I014",
+    "weight": 5,
+    "volume": 17,
+    "category": "food",
+    "priority": 1
+   },
+   {
+    "item_id": "I015",
+    "weight": 14,
+    "volume": 5,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I016",
+    "weight": 9,
+    "volume": 15,
+    "category": "electronics",
+    "priority": 3
+   },
+   {
+    "item_id": "I017",
+    "weight": 4,
+    "volume": 14,
+    "category": "glass",
+    "priority": 3
+   },
+   {
+    "item_id": "I018",
+    "weight": 6,
+    "volume": 10,
+    "category": "food",
+    "priority": 2
+   },
+   {
+    "item_id": "I019",
+    "weight": 7,
+    "volume": 11,
+    "category": "electronics",
+    "priority": 1
+   },
+   {
+    "item_id": "I020",
+    "weight": 15,
+    "volume": 18,
+    "category": "food",
+    "priority": 3
+   },
+   {
+    "item_id": "I021",
+    "weight": 11,
+    "volume": 9,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I022",
+    "weight": 3,
+    "volume": 20,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I023",
+    "weight": 14,
+    "volume": 10,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I024",
+    "weight": 3,
+    "volume": 19,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I025",
+    "weight": 13,
+    "volume": 10,
+    "category": "general",
+    "priority": 3
+   },
+   {
+    "item_id": "I026",
+    "weight": 6,
+    "volume": 9,
+    "category": "general",
+    "priority": 1
+   },
+   {
+    "item_id": "I027",
+    "weight": 11,
+    "volume": 5,
+    "category": "food",
+    "priority": 2
+   },
+   {
+    "item_id": "I028",
+    "weight": 9,
+    "volume": 5,
+    "category": "glass",
+    "priority": 1
+   },
+   {
+    "item_id": "I029",
+    "weight": 6,
+    "volume": 12,
+    "category": "general",
+    "priority": 2
+   }
+  ],
+  "bin_unavailability": [],
+  "capacity_changes": {
+   "B00": 46
+  },
+  "event_id": "BP02__capacity_change__v1",
+  "requirements": [
+   {
+    "requirement_id": "schema.valid",
+    "kind": "schema",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "environment.view_identity",
+    "kind": "environment",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "items.complete",
+    "kind": "items",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "items.identity",
+    "kind": "items",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "bins.capacity_weight",
+    "kind": "bins",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "bins.capacity_volume",
+    "kind": "bins",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "category.glass_separate",
+    "kind": "category",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "category.food_electronics_separate",
+    "kind": "category",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "zone.zone_c_restriction",
+    "kind": "zone",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": false,
+    "source": "protocol.v1",
+    "parameters": {}
+   },
+   {
+    "requirement_id": "capacity_change.respected",
+    "kind": "capacity_change",
+    "checkable": true,
+    "hard": true,
+    "is_event_requirement": true,
+    "source": "event",
+    "parameters": {
+     "bin_id": "B00",
+     "new_capacity": 46
+    }
+   }
+  ]
+ },
+ "reference": {
+  "path": "references/BP02__capacity_change.json"
+ },
+ "stale": {
+  "path": "stale/BP02__capacity_change.json"
+ }
+}

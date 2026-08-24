@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "checks": {
+    "episode_count": true,
+    "reference_count": true,
+    "stale_count": true,
+    "task_count": true,
+    "all_scenarios_present": true,
+    "real_llm_called": false
+  }
+}

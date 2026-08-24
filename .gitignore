@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+exp_config.local
+output/
+*.log
+.DS_Store

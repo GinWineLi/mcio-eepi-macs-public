@@ -1,0 +1,1 @@
+{"base_id":"FT06","event_id":"FT06__release_time__v1","event_type":"release_time","from_view_id":"FT06__v0","payload":{"job_release_times":{"J000":6,"J001":1},"v0_makespan":55},"payload_sha256":"7ef82323498cefa8d42c9ceceeeb36830aff0e637c92a77f07ab89a132c3ff6d","to_view_id":"FT06__release_time__v1"}

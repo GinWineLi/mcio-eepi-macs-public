@@ -1,0 +1,132 @@
+{
+ "episode_id": "BP01__objective_switch",
+ "view_id": "BP01__objective_switch__v1",
+ "source_view_id": "BP01__v0",
+ "schedule": {
+  "view_id": "BP01__v0",
+  "environment_version": 0,
+  "objective_type": "min_bins",
+  "assignments": [
+   {
+    "item_id": "I000",
+    "bin_id": "B00"
+   },
+   {
+    "item_id": "I001",
+    "bin_id": "B03"
+   },
+   {
+    "item_id": "I002",
+    "bin_id": "B05"
+   },
+   {
+    "item_id": "I003",
+    "bin_id": "B01"
+   },
+   {
+    "item_id": "I004",
+    "bin_id": "B06"
+   },
+   {
+    "item_id": "I005",
+    "bin_id": "B03"
+   },
+   {
+    "item_id": "I006",
+    "bin_id": "B03"
+   },
+   {
+    "item_id": "I007",
+    "bin_id": "B03"
+   },
+   {
+    "item_id": "I008",
+    "bin_id": "B06"
+   },
+   {
+    "item_id": "I009",
+    "bin_id": "B01"
+   },
+   {
+    "item_id": "I010",
+    "bin_id": "B02"
+   },
+   {
+    "item_id": "I011",
+    "bin_id": "B02"
+   },
+   {
+    "item_id": "I012",
+    "bin_id": "B01"
+   },
+   {
+    "item_id": "I013",
+    "bin_id": "B05"
+   },
+   {
+    "item_id": "I014",
+    "bin_id": "B00"
+   },
+   {
+    "item_id": "I015",
+    "bin_id": "B02"
+   },
+   {
+    "item_id": "I016",
+    "bin_id": "B01"
+   },
+   {
+    "item_id": "I017",
+    "bin_id": "B06"
+   },
+   {
+    "item_id": "I018",
+    "bin_id": "B05"
+   },
+   {
+    "item_id": "I019",
+    "bin_id": "B00"
+   }
+  ]
+ },
+ "verification": {
+  "execution_class": "OK",
+  "execution_ok": true,
+  "schema_ok": false,
+  "hard_checks": {
+   "schema.valid": true,
+   "environment.view_identity": false,
+   "items.complete": true,
+   "items.identity": true,
+   "bins.capacity_weight": true,
+   "bins.capacity_volume": true,
+   "category.glass_separate": true,
+   "category.food_electronics_separate": true,
+   "zone.zone_c_restriction": true
+  },
+  "event_checks": {
+   "objective.strict_improvement": false
+  },
+  "tcsr_checks": {
+   "schema.valid": true,
+   "environment.view_identity": false,
+   "items.complete": true,
+   "items.identity": true,
+   "bins.capacity_weight": true,
+   "bins.capacity_volume": true,
+   "category.glass_separate": true,
+   "category.food_electronics_separate": true,
+   "zone.zone_c_restriction": true,
+   "objective.strict_improvement": true
+  },
+  "hfr": 0.0,
+  "ers": 0.0,
+  "adapted": false,
+  "objective_value": 0.8,
+  "num_bins": 6,
+  "utilization": 0.8,
+  "problems": [
+   "schedule view_id/environment_version does not match current view"
+  ]
+ }
+}

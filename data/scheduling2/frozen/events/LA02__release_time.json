@@ -1,0 +1,1 @@
+{"base_id":"LA02","event_id":"LA02__release_time__v1","event_type":"release_time","from_view_id":"LA02__v0","payload":{"job_release_times":{"J008":1,"J009":1},"v0_makespan":655},"payload_sha256":"f01c7ac79471be1b230830a8fb1b1383d01c10c572049693280c5654dac98e5b","to_view_id":"LA02__release_time__v1"}

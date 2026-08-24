@@ -1,0 +1,13 @@
+{
+ "event_id": "BP01__capacity_change__v1",
+ "event_type": "capacity_change",
+ "base_id": "BP01",
+ "from_view_id": "BP01__v0",
+ "to_view_id": "BP01__capacity_change__v1",
+ "payload": {
+  "bin_id": "B00",
+  "new_capacity": 22,
+  "v0_num_bins": 6
+ },
+ "payload_sha256": "3e4b64110135ba7e945f791f71e708051d5d0993053df891c7c82170129071c1"
+}

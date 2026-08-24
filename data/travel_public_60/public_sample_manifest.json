@@ -1,0 +1,115 @@
+{
+  "schema_version": "public-travel-sample-v1",
+  "task_count": 60,
+  "denominator": 60,
+  "task_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9",
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "20",
+    "21",
+    "22",
+    "25",
+    "27",
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "39",
+    "40",
+    "41",
+    "45",
+    "49",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "59",
+    "60",
+    "61",
+    "64",
+    "65",
+    "66",
+    "69",
+    "71",
+    "74",
+    "75",
+    "77",
+    "79",
+    "80",
+    "85",
+    "92",
+    "95",
+    "101",
+    "111",
+    "113",
+    "114",
+    "116",
+    "120"
+  ],
+  "selection_policy": {
+    "type": "deterministic_round_robin_stratification",
+    "strata": [
+      "axis_A_objective",
+      "axis_D_multi_objective",
+      "axis_C_primary_constraint"
+    ],
+    "description": "One task from every non-empty three-axis stratum, then round-robin remaining tasks by ascending full-stratum size and task id.",
+    "source": "data/tasks_120_taxonomy.json in the research repository; the full 120-task source is not published here."
+  },
+  "strata_counts": {
+    "axis_A_objective": {
+      "cost_min": 9,
+      "rating_max": 23,
+      "spend_high": 12,
+      "time_max": 8,
+      "time_min": 8
+    },
+    "axis_D_multi_objective": {
+      "multi_component_weighted_sum": 17,
+      "single_objective": 43
+    },
+    "axis_C_primary_constraint": {
+      "budget": 12,
+      "date_range": 11,
+      "entity_category": 7,
+      "entity_exact": 11,
+      "price": 3,
+      "rating": 7,
+      "transport": 5,
+      "travel_days": 4
+    }
+  },
+  "files": {
+    "tasks": "tasks.json",
+    "gold_reference": "gold_reference/id_<question_id>.json",
+    "evaluation_specs": "evaluation_specs/id_<question_id>.json",
+    "evaluator": "benchmark/evaluate/evaluate.py"
+  },
+  "disclosure": {
+    "partial_evaluation_sample": true,
+    "gold_executable_solutions_included": false,
+    "gold_for_remaining_travel_tasks_included": false,
+    "gold_reference_is_for_evaluation_only": true
+  },
+  "sha256": {
+    "tasks.json": "d39e212ce2352d4b7c3567508da3a9139958ad6b32131ddd7936ecd00008fc56"
+  }
+}
